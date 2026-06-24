@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <!-- Společné jádro uzlu, přeužité reálným WebApi nodem i simulací.
+         Skládá vrstvy do běhu uzlu. Typ (host/Exe) doladíme až u obsahu. -->
+    <ItemGroup>
+        <ProjectReference Include="..\Personix.Infrastructure\Personix.Infrastructure.csproj" />
+        <ProjectReference Include="..\Personix.Persistence\Personix.Persistence.csproj" />
+        <ProjectReference Include="..\Plugins\Personix.PluginContracts\Personix.PluginContracts.csproj" />
+    </ItemGroup>
+</Project>

@@ -1,0 +1,25 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="docs\readme.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src\Personix.Domain\Personix.Domain.csproj" />
+    <Project Path="src\Personix.Application\Personix.Application.csproj" />
+    <Project Path="src\Personix.Infrastructure\Personix.Infrastructure.csproj" />
+    <Project Path="src\Personix.Persistence\Personix.Persistence.csproj" />
+    <Project Path="src\Personix.WebApi.Common\Personix.WebApi.Common.csproj" />
+    <Project Path="src\Personix.Ui\Personix.Ui.csproj" />
+    <Project Path="src\Personix.Orchestrator\Personix.Orchestrator.csproj" />
+  </Folder>
+  <Folder Name="/src/Plugins/">
+    <Project Path="src\Plugins\Personix.PluginContracts\Personix.PluginContracts.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test\Personix.Domain.Tests\Personix.Domain.Tests.csproj" />
+    <Project Path="test\Personix.Application.Tests\Personix.Application.Tests.csproj" />
+    <Project Path="test\Personix.Environment\Personix.Environment.csproj" />
+    <Project Path="test\Personix.Environment.Tests\Personix.Environment.Tests.csproj" />
+    <Project Path="test\Personix.Simulation.Tests\Personix.Simulation.Tests.csproj" />
+    <Project Path="test\Personix.Architecture.Tests\Personix.Architecture.Tests.csproj" />
+  </Folder>
+</Solution>
