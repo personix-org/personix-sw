@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <!-- Simulace sítě = testy: roztočí N uzlů z WebApi.Common jádra a ověří chování. -->
+    <PropertyGroup>
+        <IsPackable>false</IsPackable>
+        <IsTestProject>true</IsTestProject>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="Microsoft.NET.Test.Sdk" />
+        <PackageReference Include="xunit" />
+        <PackageReference Include="xunit.runner.visualstudio" />
+        <PackageReference Include="Shouldly" />
+    </ItemGroup>
+    <ItemGroup>
+        <ProjectReference Include="..\..\src\Personix.WebApi.Common\Personix.WebApi.Common.csproj" />
+        <ProjectReference Include="..\Personix.Environment\Personix.Environment.csproj" />
+    </ItemGroup>
+</Project>

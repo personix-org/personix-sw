@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <!-- Infrastruktura: P2P transport, krypto/multi-sig, verifikátoři. Implementuje rozhraní z Application. -->
+    <ItemGroup>
+        <ProjectReference Include="..\Personix.Application\Personix.Application.csproj" />
+    </ItemGroup>
+</Project>

@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <!-- UI uzlu (záložky = pluginy, dle mockupu). Blazor SDK doladíme až u obsahu. -->
+    <ItemGroup>
+        <ProjectReference Include="..\Plugins\Personix.PluginContracts\Personix.PluginContracts.csproj" />
+    </ItemGroup>
+</Project>

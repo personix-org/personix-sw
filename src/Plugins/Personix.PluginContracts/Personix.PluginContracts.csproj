@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <!-- Kontrakty pluginů (záložky UI = pluginy). Čistá rozhraní, bez závislostí. -->
+</Project>

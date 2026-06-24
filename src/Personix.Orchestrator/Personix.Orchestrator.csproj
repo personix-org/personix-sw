@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <!-- Aspire AppHost: přepínač reálný node vs simulace.
+         Aspire balíček a reference na běhové projekty doplníme až u obsahu. -->
+</Project>
