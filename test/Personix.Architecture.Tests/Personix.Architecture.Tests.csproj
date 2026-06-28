@@ -9,5 +9,7 @@
         <ProjectReference Include="..\..\src\Personix.Application\Personix.Application.csproj" />
         <ProjectReference Include="..\..\src\Personix.Infrastructure\Personix.Infrastructure.csproj" />
         <ProjectReference Include="..\..\src\Personix.Persistence\Personix.Persistence.csproj" />
+        <ProjectReference Include="..\..\src\Personix.WebApi.Common\Personix.WebApi.Common.csproj" />
+        <ProjectReference Include="..\..\src\Plugins\Personix.PluginContracts\Personix.PluginContracts.csproj" />
     </ItemGroup>
 </Project>
