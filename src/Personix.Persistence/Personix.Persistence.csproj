@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
-    <!-- Perzistence: úložiště uzlu (EF Core). Implementuje repozitáře z Application. -->
+    <!-- Persistence: node storage (EF Core). Implements the repositories from Application. -->
     <ItemGroup>
         <ProjectReference Include="..\Personix.Application\Personix.Application.csproj" />
     </ItemGroup>

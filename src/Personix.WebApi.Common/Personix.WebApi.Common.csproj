@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
-    <!-- Společné jádro uzlu, přeužité reálným WebApi nodem i simulací.
-         Skládá vrstvy do běhu uzlu. Typ (host/Exe) doladíme až u obsahu. -->
+    <!-- Shared node core, reused by both the real WebApi node and the simulation.
+         Composes the layers into a running node. Project type (host/Exe) will be set up with content. -->
     <ItemGroup>
         <ProjectReference Include="..\Personix.Infrastructure\Personix.Infrastructure.csproj" />
         <ProjectReference Include="..\Personix.Persistence\Personix.Persistence.csproj" />

@@ -1,0 +1,14 @@
+<Project>
+
+  <!-- Test-only packages shared by every test project. Lives in .targets (not .props) so the
+       condition sees the FINAL value of IsTestProject — a support library that opts out
+       (IsTestProject=false) is skipped and never pulls in the test stack. Versions come from
+       central package management (Directory.Packages.props). -->
+  <ItemGroup Condition="'$(IsTestProject)' == 'true'">
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+    <PackageReference Include="Shouldly" />
+  </ItemGroup>
+
+</Project>

@@ -1,14 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
-    <PropertyGroup>
-        <IsPackable>false</IsPackable>
-        <IsTestProject>true</IsTestProject>
-    </PropertyGroup>
-    <ItemGroup>
-        <PackageReference Include="Microsoft.NET.Test.Sdk" />
-        <PackageReference Include="xunit" />
-        <PackageReference Include="xunit.runner.visualstudio" />
-        <PackageReference Include="Shouldly" />
-    </ItemGroup>
+    <!-- IsPackable / IsTestProject and the shared test packages come from test/Directory.Build.* -->
     <ItemGroup>
         <ProjectReference Include="..\..\src\Personix.Domain\Personix.Domain.csproj" />
     </ItemGroup>

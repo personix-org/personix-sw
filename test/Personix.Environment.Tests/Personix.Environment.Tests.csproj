@@ -1,16 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
-    <!-- Vlastní testy simulovaného prostředí (latence, ztráta paketů, onion routing, čas). -->
-    <PropertyGroup>
-        <IsPackable>false</IsPackable>
-        <IsTestProject>true</IsTestProject>
-    </PropertyGroup>
+    <!-- Tests for the simulated environment itself (latency, packet loss, onion routing, time).
+         IsPackable / IsTestProject and the shared test packages come from test/Directory.Build.* -->
     <ItemGroup>
-        <PackageReference Include="Microsoft.NET.Test.Sdk" />
-        <PackageReference Include="xunit" />
-        <PackageReference Include="xunit.runner.visualstudio" />
-        <PackageReference Include="Shouldly" />
-    </ItemGroup>
-    <ItemGroup>
-        <ProjectReference Include="..\Personix.Environment\Personix.Environment.csproj" />
+        <ProjectReference Include="..\..\testsupport\Personix.Environment\Personix.Environment.csproj" />
     </ItemGroup>
 </Project>

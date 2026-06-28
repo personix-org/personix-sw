@@ -17,9 +17,11 @@
   <Folder Name="/test/">
     <Project Path="test\Personix.Domain.Tests\Personix.Domain.Tests.csproj" />
     <Project Path="test\Personix.Application.Tests\Personix.Application.Tests.csproj" />
-    <Project Path="test\Personix.Environment\Personix.Environment.csproj" />
     <Project Path="test\Personix.Environment.Tests\Personix.Environment.Tests.csproj" />
     <Project Path="test\Personix.Simulation.Tests\Personix.Simulation.Tests.csproj" />
     <Project Path="test\Personix.Architecture.Tests\Personix.Architecture.Tests.csproj" />
+  </Folder>
+  <Folder Name="/testsupport/">
+    <Project Path="testsupport\Personix.Environment\Personix.Environment.csproj" />
   </Folder>
 </Solution>

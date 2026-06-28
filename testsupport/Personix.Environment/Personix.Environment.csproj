@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <!-- Simulated environment for tests: internet, Tor transport, clock.
+         Fake implementations of production ports, so we don't need thousands of real nodes running.
+         Test-only: production src/ must not reference it (enforced by Architecture.Tests).
+         Lives under testsupport/ (not test/) so it is not treated as a test project. -->
+    <ItemGroup>
+        <ProjectReference Include="..\..\src\Personix.Application\Personix.Application.csproj" />
+    </ItemGroup>
+</Project>

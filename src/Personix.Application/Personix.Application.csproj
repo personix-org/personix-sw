@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
-    <!-- Aplikační vrstva: CQRS handlery, validátory, rozhraní. Závisí jen na Domain. -->
+    <!-- Application layer: CQRS handlers, validators, interfaces. Depends only on Domain. -->
     <ItemGroup>
         <ProjectReference Include="..\Personix.Domain\Personix.Domain.csproj" />
     </ItemGroup>

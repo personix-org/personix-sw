@@ -1,8 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-    <!-- Simulované prostředí pro testy: internet, Tor transport, hodiny.
-         Fake implementace produkčních portů, ať nemusí běžet tisíce reálných uzlů.
-         Test-only: produkční src/ na něj nesmí sahat (hlídá Architecture.Tests). -->
-    <ItemGroup>
-        <ProjectReference Include="..\..\src\Personix.Application\Personix.Application.csproj" />
-    </ItemGroup>
-</Project>

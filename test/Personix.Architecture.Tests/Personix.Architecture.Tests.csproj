@@ -1,14 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
-    <!-- NetArchTest: hlídá pravidla závislostí mezi vrstvami a naming. -->
-    <PropertyGroup>
-        <IsPackable>false</IsPackable>
-        <IsTestProject>true</IsTestProject>
-    </PropertyGroup>
+    <!-- NetArchTest: enforces dependency rules between layers and naming conventions.
+         IsPackable / IsTestProject and the shared test packages come from test/Directory.Build.* -->
     <ItemGroup>
-        <PackageReference Include="Microsoft.NET.Test.Sdk" />
-        <PackageReference Include="xunit" />
-        <PackageReference Include="xunit.runner.visualstudio" />
-        <PackageReference Include="Shouldly" />
         <PackageReference Include="NetArchTest.Rules" />
     </ItemGroup>
     <ItemGroup>

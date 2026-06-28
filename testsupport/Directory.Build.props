@@ -1,0 +1,12 @@
+<Project>
+
+  <!-- Inherit the repository-root build props (net11.0, nullable, implicit usings, ...). -->
+  <Import Project="../Directory.Build.props" />
+
+  <PropertyGroup>
+    <!-- Test-support libraries: consumed BY tests, but not test projects themselves
+         and never shipped as packages. -->
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+</Project>

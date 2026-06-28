@@ -1,0 +1,14 @@
+<Project>
+
+  <!-- Inherit the repository-root build props (net11.0, nullable, implicit usings, ...). -->
+  <Import Project="../Directory.Build.props" />
+
+  <PropertyGroup>
+    <!-- Nothing under test/ ships as a NuGet package. -->
+    <IsPackable>false</IsPackable>
+    <!-- Default for the test/ tree. Non-test support libraries (e.g. Personix.Environment)
+         opt out by setting this back to false in their own csproj. -->
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+</Project>
