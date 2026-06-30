@@ -8,6 +8,6 @@ namespace Personix.Environment.Simulation;
 /// </summary>
 internal interface ISimulationStep
 {
-    /// <summary>Run the work due on <paramref name="tick"/>.</summary>
-    Task ExecuteAsync(long tick, CancellationToken cancellationToken);
+    /// <summary>Run the work due on <paramref name="tick"/> (carries the tick number and its log id).</summary>
+    Task ExecuteAsync(TickContext tick, CancellationToken cancellationToken);
 }
