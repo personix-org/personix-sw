@@ -31,3 +31,7 @@ Solution skeleton only. Filled in feature by feature.
 - `src/Personix.Orchestrator` — Aspire orchestration (node / simulation)
 - `test/Personix.Environment` — simulated internet / Tor / clock
 - `test/Personix.Simulation.Tests` — network-as-tests
+
+## License
+
+[MIT](LICENSE) © Personix
