@@ -1,6 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-    <!-- Node UI (tabs = plugins, per the mockup). Blazor SDK will be set up with content. -->
-    <ItemGroup>
-        <ProjectReference Include="..\Plugins\Personix.PluginContracts\Personix.PluginContracts.csproj" />
-    </ItemGroup>
-</Project>

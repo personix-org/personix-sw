@@ -3,9 +3,12 @@
          IsPackable / IsTestProject and the shared test packages come from test/Directory.Build.* -->
     <ItemGroup>
         <PackageReference Include="NetArchTest.Rules" />
+        <!-- Project-specific global using; the shared Shouldly/Xunit ones come from test/Directory.Build.targets. -->
+        <Using Include="NetArchTest.Rules" />
     </ItemGroup>
     <ItemGroup>
         <ProjectReference Include="..\..\src\Personix.Domain\Personix.Domain.csproj" />
+        <ProjectReference Include="..\..\src\Personix.Networking\Personix.Networking.csproj" />
         <ProjectReference Include="..\..\src\Personix.Application\Personix.Application.csproj" />
         <ProjectReference Include="..\..\src\Personix.Infrastructure\Personix.Infrastructure.csproj" />
         <ProjectReference Include="..\..\src\Personix.Persistence\Personix.Persistence.csproj" />

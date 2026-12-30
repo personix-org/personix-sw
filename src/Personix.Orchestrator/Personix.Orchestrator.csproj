@@ -1,4 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-    <!-- Aspire AppHost: switches between the real node and the simulation.
-         Aspire package and references to runtime projects will be added with content. -->
-</Project>

@@ -9,6 +9,12 @@
     <PackageReference Include="xunit" />
     <PackageReference Include="xunit.runner.visualstudio" />
     <PackageReference Include="Shouldly" />
+    <!-- Global usings every test project shares (xunit facts + Shouldly asserts), so individual
+         projects don't each repeat a GlobalUsings.cs. Test-specific ones (e.g. NetArchTest.Rules)
+         stay in the project that has the package. -->
+    <Using Include="Xunit" />
+    <Using Include="Shouldly" />
+    <Using Include="System.Text" />
   </ItemGroup>
 
 </Project>

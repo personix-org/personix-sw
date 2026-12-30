@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <!-- IsPackable / IsTestProject and the shared test packages come from test/Directory.Build.* -->
+    <ItemGroup>
+        <PackageReference Include="Moq" />
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+        <PackageReference Include="Microsoft.Extensions.Diagnostics.Testing" />
+    </ItemGroup>
+    <ItemGroup>
+        <ProjectReference Include="..\..\src\Personix.Infrastructure\Personix.Infrastructure.csproj" />
+    </ItemGroup>
+</Project>

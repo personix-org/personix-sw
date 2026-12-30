@@ -9,6 +9,7 @@ namespace Personix.Architecture.Tests;
 public sealed class LayerDependencyTests
 {
     private const string Domain = "Personix.Domain";
+    private const string Networking = "Personix.Networking";
     private const string Application = "Personix.Application";
     private const string Infrastructure = "Personix.Infrastructure";
     private const string Persistence = "Personix.Persistence";
@@ -20,10 +21,23 @@ public sealed class LayerDependencyTests
     {
         var result = Types.InAssembly(AssemblyReferences.Domain)
             .Should()
-            .NotHaveDependencyOnAny(Application, Infrastructure, Persistence, WebApiCommon)
+            .NotHaveDependencyOnAny(Networking, Application, Infrastructure, Persistence, WebApiCommon)
             .GetResult();
 
         result.IsSuccessful.ShouldBeTrue(Describe("Domain", result));
+    }
+
+    [Fact]
+    public void Networking_ShouldOnlyDependOn_Domain()
+    {
+        // The wire contract sits at the bottom next to Domain: it may use domain models (addresses) but
+        // must not reach up into any layer above, so every layer can reference it downward.
+        var result = Types.InAssembly(AssemblyReferences.Networking)
+            .Should()
+            .NotHaveDependencyOnAny(Application, Infrastructure, Persistence, WebApiCommon)
+            .GetResult();
+
+        result.IsSuccessful.ShouldBeTrue(Describe("Networking", result));
     }
 
     [Fact]

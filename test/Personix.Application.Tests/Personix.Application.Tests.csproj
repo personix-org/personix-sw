@@ -2,6 +2,7 @@
     <!-- IsPackable / IsTestProject and the shared test packages come from test/Directory.Build.* -->
     <ItemGroup>
         <PackageReference Include="Moq" />
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
     </ItemGroup>
     <ItemGroup>
         <ProjectReference Include="..\..\src\Personix.Application\Personix.Application.csproj" />

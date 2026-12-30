@@ -11,5 +11,23 @@
         <PackageVersion Include="Moq" Version="4.20.72" />
         <PackageVersion Include="Shouldly" Version="4.2.1" />
         <PackageVersion Include="NetArchTest.Rules" Version="1.3.2" />
+        <PackageVersion Include="Microsoft.Extensions.Diagnostics.Testing" Version="10.7.0" />
+    </ItemGroup>
+    <ItemGroup>
+        <!-- Shared libraries from nuget.org -->
+        <PackageVersion Include="Personix.Mediator" Version="1.0.0" />
+    </ItemGroup>
+    <ItemGroup>
+        <!-- Crypto. Ed25519 (node signatures) and SHA3-256 (the .onion address checksum) are both absent
+             from .NET on macOS: SHA3_256.IsSupported is false there, and the approved Ed25519 API
+             (dotnet/runtime#63174, milestone 11.0.0) has not landed in the preview we build on.
+             BouncyCastle is the only package that covers both. Drop it once Ed25519 ships in the SDK and
+             SHA3 works on this platform. -->
+        <PackageVersion Include="BouncyCastle.Cryptography" Version="2.6.2" />
+    </ItemGroup>
+    <ItemGroup>
+        <!-- Framework extensions -->
+        <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.0.9" />
+        <PackageVersion Include="Microsoft.Extensions.Diagnostics" Version="10.0.9" />
     </ItemGroup>
 </Project>

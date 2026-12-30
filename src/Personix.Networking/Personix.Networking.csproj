@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <!-- Wire contract: the node-to-node packet (envelope / head / body), its enums, routes, addressing and
+         JSON serialization. Sits at the bottom next to Domain so every layer that builds, sends, receives or
+         validates a packet — Application, Infrastructure, WebApi.Common — references it downward, with no
+         inverted dependency. The OnionGateway never sees it: the packet rides through the gateway as an
+         opaque payload. -->
+    <ItemGroup>
+        <ProjectReference Include="..\Personix.Domain\Personix.Domain.csproj" />
+    </ItemGroup>
+    <ItemGroup>
+        <!-- Ed25519 + SHA3-256, neither reachable from the SDK on this platform. A v3 .onion address IS an
+             ed25519 public key, so addressing and signing are part of the wire contract and live here. -->
+        <PackageReference Include="BouncyCastle.Cryptography" />
+    </ItemGroup>
+    <ItemGroup>
+      <Compile Update="Packets\PacketBody.cs">
+        <DependentUpon>PacketEnvelope.cs</DependentUpon>
+      </Compile>
+      <Compile Update="Packets\PacketHead.cs">
+        <DependentUpon>PacketEnvelope.cs</DependentUpon>
+      </Compile>
+    </ItemGroup>
+</Project>

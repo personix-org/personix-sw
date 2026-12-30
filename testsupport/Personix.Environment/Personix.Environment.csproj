@@ -6,9 +6,13 @@
     <ItemGroup>
         <ProjectReference Include="..\..\src\Personix.Application\Personix.Application.csproj" />
     </ItemGroup>
+    <ItemGroup>
+        <PackageReference Include="Personix.Mediator" />
+    </ItemGroup>
     <!-- The simulation types stay internal (production must not see them); the tests for this
          environment need to reach them directly. -->
     <ItemGroup>
         <InternalsVisibleTo Include="Personix.Environment.Tests" />
+        <InternalsVisibleTo Include="Personix.Simulation.Tests" />
     </ItemGroup>
 </Project>

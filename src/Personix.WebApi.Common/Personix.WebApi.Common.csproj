@@ -6,4 +6,9 @@
         <ProjectReference Include="..\Personix.Persistence\Personix.Persistence.csproj" />
         <ProjectReference Include="..\Plugins\Personix.PluginContracts\Personix.PluginContracts.csproj" />
     </ItemGroup>
+    <ItemGroup>
+      <Folder Include="EndPointsBaseMethods\V1\" />
+      <Folder Include="MappingProfiles\V1\" />
+      <Folder Include="Options\" />
+    </ItemGroup>
 </Project>

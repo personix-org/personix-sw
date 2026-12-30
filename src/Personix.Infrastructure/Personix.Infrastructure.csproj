@@ -3,4 +3,16 @@
     <ItemGroup>
         <ProjectReference Include="..\Personix.Application\Personix.Application.csproj" />
     </ItemGroup>
+    <ItemGroup>
+        <PackageReference Include="Personix.Mediator" />
+        <PackageReference Include="Microsoft.Extensions.Diagnostics" />
+    </ItemGroup>
+    <ItemGroup>
+        <InternalsVisibleTo Include="Personix.Infrastructure.Tests" />
+    </ItemGroup>
+    <ItemGroup>
+      <Folder Include="OutboundPipelineBehaviours\" />
+      <Folder Include="Services\" />
+      <Folder Include="Workers\" />
+    </ItemGroup>
 </Project>

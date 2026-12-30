@@ -3,4 +3,10 @@
     <ItemGroup>
         <ProjectReference Include="..\Personix.Application\Personix.Application.csproj" />
     </ItemGroup>
+    <ItemGroup>
+      <Folder Include="DbContext\" />
+      <Folder Include="Entities\" />
+      <Folder Include="MappingProfiles\" />
+      <Folder Include="Repositories\" />
+    </ItemGroup>
 </Project>

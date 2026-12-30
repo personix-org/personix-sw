@@ -9,6 +9,7 @@ namespace Personix.Architecture.Tests;
 internal static class AssemblyReferences
 {
     internal static readonly Assembly Domain = typeof(global::Personix.Domain.AssemblyMarker).Assembly;
+    internal static readonly Assembly Networking = typeof(global::Personix.Networking.AssemblyMarker).Assembly;
     internal static readonly Assembly Application = typeof(global::Personix.Application.AssemblyMarker).Assembly;
     internal static readonly Assembly Infrastructure = typeof(global::Personix.Infrastructure.AssemblyMarker).Assembly;
     internal static readonly Assembly Persistence = typeof(global::Personix.Persistence.AssemblyMarker).Assembly;
@@ -17,5 +18,5 @@ internal static class AssemblyReferences
 
     /// <summary>All production (src/) assemblies — used for rules that must hold across the board.</summary>
     internal static readonly Assembly[] Production =
-        [Domain, Application, Infrastructure, Persistence, WebApiCommon, PluginContracts];
+        [Domain, Networking, Application, Infrastructure, Persistence, WebApiCommon, PluginContracts];
 }

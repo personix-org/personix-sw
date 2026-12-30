@@ -2,6 +2,9 @@
     <!-- Network simulation = tests: spins up N nodes from the WebApi.Common core and verifies behavior.
          IsPackable / IsTestProject and the shared test packages come from test/Directory.Build.* -->
     <ItemGroup>
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    </ItemGroup>
+    <ItemGroup>
         <ProjectReference Include="..\..\src\Personix.WebApi.Common\Personix.WebApi.Common.csproj" />
         <ProjectReference Include="..\..\testsupport\Personix.Environment\Personix.Environment.csproj" />
     </ItemGroup>

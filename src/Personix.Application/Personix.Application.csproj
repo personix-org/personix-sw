@@ -2,5 +2,16 @@
     <!-- Application layer: CQRS handlers, validators, interfaces. Depends only on Domain. -->
     <ItemGroup>
         <ProjectReference Include="..\Personix.Domain\Personix.Domain.csproj" />
+        <ProjectReference Include="..\Personix.Networking\Personix.Networking.csproj" />
+    </ItemGroup>
+    <ItemGroup>
+        <PackageReference Include="Personix.Mediator" />
+    </ItemGroup>
+    <ItemGroup>
+      <Folder Include="Features\V1\" />
+      <Folder Include="Interfaces\Providers\" />
+      <Folder Include="Interfaces\Repositories\" />
+      <Folder Include="Interfaces\Services\" />
+      <Folder Include="PipelineBehaviours\" />
     </ItemGroup>
 </Project>
